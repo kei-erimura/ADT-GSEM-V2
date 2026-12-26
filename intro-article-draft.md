@@ -1,6 +1,5 @@
 # AIに「80点」と言わせて安心していませんか？──穴を見逃さないための“検疫パイプライン”入門
 
-- **サブタイトル案：** 構造分析ツールがないなら、会話の作法でつくればいい。GSEM V2 / ADT v2.1 の超訳ガイド
 - **想定読者：** 企業内SE・情シス、企画・PM、品質/監査担当、AIプロンプト活用に少し疲れた人
 - **作成日：** 2026/12/25（GitHub向けMermaid図解組み込み版：2026/12/26）
 
@@ -138,22 +137,3 @@ AIに「85点」と言ってもらうのは気持ちいいけれど、現場を�
 - **レビュー時の合言葉（即NG基準）：** ①0.00〜1.00や%の点数が出た、②欠損や偏りが「問題なし」に丸められた、③「意識を高める」で終わった――どれかが出たら、もう1回検疫からやり直しです。
 
 次回の本編では、実際に「罠を仕込んだサンプル」をどう通し、どこで赤ランプが点くのかを業種別にのぞいていきます。
-
----
-
-## 付録：note公開時のイラスト・画像差し替え用プロンプト
-
-GitHub上では上記の Mermaid 図解がそのまま描画されます。note等（Mermaid非対応環境）へ転載する際は、各 Mermaid をPNG画像へ書き出して貼るか、必要に応じて以下のプロンプトでアイキャッチ・挿絵を作成してください。
-
-1. **イラスト1（アイキャッチ）：85点の札を持つAIと床の穴**
-   - `Friendly editorial Japanese tech-blog illustration, two-panel comic style, clean ink outlines, muted slate blue, warm cream, and coral red accents. Left panel: cheerful robot holding up a sign reading "85 PTS" while standing on a floor with a gaping missing hole underneath. Right panel: calm engineer placing a glowing caution barrier around the hole. Flat vector aesthetic, crisp shadows, no clutter, high legibility.`
-2. **図解1（3つの錯覚）：**
-   - `Clean editorial infographic of three cards side by side on a light cream background, magnifying glass revealing hidden sticky notes behind each card. Card 1: high pass rate with a "bias" tag. Card 2: looping copy-paste arrows with a "circular" tag. Card 3: speech bubble with an "unverified" tag. Minimalist technical illustration, crisp vector shapes.`
-3. **図解2（駅改札・5段パイプライン）：**
-   - `Minimalist isometric diagram of a train-station inspection pipeline with five sequential gates and a red-and-white safety barrier gate at the exit. Soft pastel slate, teal, amber, and coral tones, clean editorial vector art, crisp borders, generous whitespace.`
-4. **イラスト2（Before / After）：**
-   - `Split editorial illustration comparing two release reviews. Left side: stamped "GO" over a stack of unverified papers with a worried expression. Right side: red-pen audit checklist with a stop sign labeled "HOLD" and clear next-evidence notes. Modern Japanese SaaS blog art style, crisp outlines.`
-5. **図解3（読者タイプ別の入口マップ）：**
-   - `Clean branching decision map for a Japanese tech article. Four role badges on the left (Ops, SE/PM, Audit, Field) connected by smooth curved lines to three destinations on the right (ADT v2.1 Single Chat, 0-B to 1/3 Triage, Full 5-Stage GSEM V2). Calm editorial palette, crisp typography layout.`
-6. **イラスト3（結び）：**
-   - `Warm editorial closing illustration of a calm engineer standing on a sturdy modular scaffolding structure labeled with clean geometric blocks, looking through binoculars toward the horizon at dusk. Soft indigo, warm amber, and cream palette, minimalist vector style, peaceful mood.`
